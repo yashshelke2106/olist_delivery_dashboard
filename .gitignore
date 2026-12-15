@@ -19,3 +19,4 @@ kaggle.json
 # Power BI / Excel temp files
 ~$*
 *.pbix.bak
+powerbi/backup/

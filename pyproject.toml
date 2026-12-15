@@ -1,7 +1,7 @@
 [project]
 name = "olist-delivery-dashboard"
 version = "0.1.0"
-description = "Add your description here"
+description = "Olist delivery performance: DuckDB checks for a Power BI report"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
