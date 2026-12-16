@@ -92,3 +92,4 @@ reports/             definitions, measures and validation notes, page screenshot
 ## Tools
 
 Python 3.12, DuckDB, pandas, uv, Power BI Desktop (Power Query, DAX).
+Claude Code (an AI coding assistant) helped write the SQL, DAX and documentation; every number was checked against the data.
