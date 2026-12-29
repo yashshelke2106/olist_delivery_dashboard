@@ -38,7 +38,7 @@ Olist Brazilian e-commerce public dataset — https://www.kaggle.com/datasets/ol
 ## Rules (decided from the profile)
 | Rule | Applies to | Reason |
 |---|---|---|
-| Analysis window Jan 2017 – Aug 2018 | all pages | months outside it have under 330 orders in total |
+| Analysis window Jan 2017 – Aug 2018 | all pages | months outside it hold only 349 orders between them (329 in 2016, 20 in Sep–Oct 2018) |
 | Delivery measures use delivered orders with an actual delivery date only | on-time %, days late, delivery days | other statuses have no delivery date |
 | One review per order: the latest answered | review measures | 547 orders have several reviews |
 | Price and freight summed at item level, never after joining to orders | GMV, freight | one order has up to 21 item rows |
