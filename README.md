@@ -60,7 +60,7 @@ and visual-level measure filters act on whole matrix rows, not cells.
 Source: [Olist Brazilian e-commerce public dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) (Kaggle, CC BY-NC-SA 4.0).
 The profile and the seven rules are in [`reports/definitions.md`](reports/definitions.md). The main ones:
 
-- Analysis window Jan 2017 – Aug 2018; other months have under 330 orders in total.
+- Analysis window Jan 2017 – Aug 2018; the other months hold only 349 orders between them.
 - Late = delivered after the estimated date, by calendar day. Delivery measures use delivered orders with valid dates only (166 orders with impossible timestamps are excluded).
 - One review per order: the latest answered.
 - An order's lateness counts for every seller in it (1,278 multi-seller orders).
